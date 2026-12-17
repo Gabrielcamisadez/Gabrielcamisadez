@@ -1,41 +1,16 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+# Gabriel Camisadez
 
-###
+Technology student focused on Linux and cybersecurity. I use my personal repositories to document what I learn and build small tools and isolated labs.
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-</div>
+## Selected projects
 
-###
+| Project | What it does |
+| --- | --- |
+| [Docker cyber lab](https://github.com/Gabrielcamisadez/docker-basic-cyber-lab) | A local Docker environment for learning network security with intentionally vulnerable services. |
+| [NVD CVE lookup](https://github.com/Gabrielcamisadez/nvd-api) | A small Python command-line tool that searches the NVD CVE API. |
+| [pidInfo](https://github.com/Gabrielcamisadez/pidInfo) | A Zsh helper for inspecting Linux processes, open files, resource use, and listening sockets. |
+| [Py-pandoc](https://github.com/Gabrielcamisadez/pypandoc) | A Python helper that converts MediaWiki text to Markdown through Pandoc. |
 
-<h3 align="left">🐧  About Me</h3>
+## Areas of interest
 
-###
-
-<p align="left">Passionate technology student specializing in Linux and cybersecurity, highly dedicated, organized, and committed to continuous learning.<br><br>I focus on hard work, personal and professional growth, and creating well-structured technical documentation.</p>
-
-###
-
-<h3 align="left">🛠 Technologies and tools</h3>
-
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gcc/gcc-original.svg" height="40" alt="gcc logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redhat/redhat-original.svg" height="40" alt="redhat logo"  />
-</div>
-
-###
-
-
-
-###
+Linux · Shell scripting · Python · Docker · Cybersecurity
