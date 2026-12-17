@@ -1,4 +1,4 @@
-# Gabriel Camisadez
+# Gabriel Cardoso
 
 Technology student focused on Linux and cybersecurity. I use my personal repositories to document what I learn and build small tools and isolated labs.
 
