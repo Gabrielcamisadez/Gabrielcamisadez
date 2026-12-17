@@ -2,7 +2,7 @@
 
 Technology student focused on Linux and cybersecurity. I use my personal repositories to document what I learn and build small tools and isolated labs.
 
-## Selected projects
+## some projects
 
 | Project | What it does |
 | --- | --- |
@@ -11,6 +11,6 @@ Technology student focused on Linux and cybersecurity. I use my personal reposit
 | [pidInfo](https://github.com/Gabrielcamisadez/pidInfo) | A Zsh helper for inspecting Linux processes, open files, resource use, and listening sockets. |
 | [Py-pandoc](https://github.com/Gabrielcamisadez/pypandoc) | A Python helper that converts MediaWiki text to Markdown through Pandoc. |
 
-## Areas of interest
+## areas of interest
 
 Linux · Shell scripting · Python · Docker · Cybersecurity
